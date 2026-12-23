@@ -122,6 +122,6 @@ python3 -m py_compile \
 
 ## License
 
-This distribution wrapper and the included `scnet-hpc` Skill are released under the [MIT License](LICENSE). Subject to the license terms, the software may be used, copied, modified, merged, published, sublicensed, and distributed, including for commercial purposes.
+This distribution wrapper and the included `scnet-hpc` Skill are released under [MITNC-1.0](LICENSE). Subject to the license terms, the software may be used, copied, modified, merged, published, sublicensed, and distributed, including for commercial purposes.
 
-Redistributions must retain the copyright notice and MIT license notice. The software is provided “as is,” without warranties of any kind. Users are responsible for evaluating the suitability and operational risks of the Plugin, Skill instructions, cluster profiles, scripts, and generated outputs in their own environment.
+Redistributions must retain the copyright notice and the MITNC-1.0 license notice. The software is provided “as is,” without warranties of any kind. Users are responsible for evaluating the suitability and operational risks of the Plugin, Skill instructions, cluster profiles, scripts, and generated outputs in their own environment.

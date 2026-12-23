@@ -46,7 +46,7 @@ jobs:
           version = Path("plugins/scnet-hpc/skills/scnet-hpc/VERSION").read_text().strip()
           assert plugin["version"] == version
           assert plugin["skills"] == "./skills/"
-          assert plugin["license"] == "MIT"
+          assert plugin["license"] == "SEE LICENSE IN LICENSE"
           assert plugin["interface"]["displayName"] == "SCNet HPC"
           assert len(plugin["interface"]["defaultPrompt"]) <= 3
 
